@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="Portofolio UI/UX Designer & Front-End Developer — Diva Rosaulina Ambarita. Case studies, proyek, dan kontak." />
+  <meta name="theme-color" content="#7c3aed">
+  <title>Portofolio Diva Rosaulina Ambarita</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="profile.jpg" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#about">Lewati ke konten utama</a>
+
+  <!-- ===== Hero Section ===== -->
+  <header class="hero">
+    <div class="hero-content reveal">
+      <div class="avatar">
+        <img class="hero-img blur-up" src="profile.jpg" width="180" height="180" alt="Foto Diva Rosaulina Ambarita" />
+      </div>
+      <h1>Halo, saya <span class="gradient-text">Diva Rosaulina Ambarita</span></h1>
+      <p class="hero-tag">UI/UX Designer • Front-End Developer</p>
+      <div class="hero-btns">
+        <a href="#contact" class="btn">Hubungi Saya</a>
+        <a href="CV.Diva Rosaulina Ambarita.pdf" class="btn-outline" target="_blank" rel="noopener noreferrer">Download CV</a>
+      </div>
+      <div class="contact-logos" aria-label="Tautan sosial">
+        <a aria-label="WhatsApp" href="https://wa.me/6283197035306" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="whatsapp.jpg" alt="WhatsApp" width="36" height="36" /></a>
+        <a aria-label="LinkedIn" href="https://www.linkedin.com/in/diva-ambarita-7988aa278/" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="linkedln.jpg" alt="LinkedIn" width="36" height="36" /></a>
+        <a aria-label="Email" href="mailto:divaambarita83@gmail.com"><img loading="lazy" src="gmail.jpg" alt="Email" width="36" height="36" /></a>
+        <a aria-label="GitHub" href="https://github.com/divaambarita" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="github.jpg" alt="GitHub" width="36" height="36" /></a>
+      </div>
+      <div class="hero-tools">
+        <button type="button" class="btn-ghost copy-email" data-email="divaambarita83@gmail.com">Salin Email</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== Navbar ===== -->
+  <nav class="navbar" aria-label="Navigasi utama">
+    <a href="#" class="brand" aria-label="Beranda">Diva Ambarita</a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav-list">
+      <span class="visually-hidden">Buka/Tutup navigasi</span>
+      <span class="hamburger" aria-hidden="true"></span>
+    </button>
+    <ul id="nav-list">
+      <li><a href="#about">Tentang</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Proyek</a></li>
+      <li><a href="#figma">Figma</a></li>
+      <li><a href="#contact">Kontak</a></li>
+    </ul>
+  </nav>
+
+  <main class="container">
+
+    <!-- ===== About Me ===== -->
+    <section id="about" class="section panel reveal">
+      <p class="eyebrow">Tentang</p>
+      <h2>Tentang Saya</h2>
+      <div class="about-layout">
+        <div class="about-copy">
+          <p>Saya mahasiswa S1 Ilmu Komputer Universitas Pertamina dengan fokus di bidang <b>UI/UX Design</b> dan <b>Front-End Development</b>. 
+          Saya percaya bahwa desain yang baik bukan hanya soal estetika, tapi juga pengalaman pengguna yang menyenangkan.</p>
+          <div class="about-ctas">
+            <a href="#figma" class="btn-outline">Lihat Case Studies</a>
+            <a href="#contact" class="btn">Kolaborasi?</a>
+          </div>
+        </div>
+        <div class="about-grid">
+          <div class="about-card">
+            🎓 <b>Pendidikan:</b><br> Universitas Pertamina, Ilmu Komputer
+          </div>
+          <div class="about-card">
+            🎯 <b>Minat:</b><br> Mobile Apps, Web Apps, User Research
+          </div>
+          <div class="about-card">
+            🛠 <b>Tools:</b><br> Figma, Flutter
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Skills ===== -->
+    <section id="skills" class="section panel reveal">
+      <p class="eyebrow">Kemampuan</p>
+      <h2>Skills</h2>
+      <div class="skills-grid">
+        <div class="skill" data-skill="Figma" data-info="Design tool untuk UI/UX" data-percent="90" title="Design tool untuk UI/UX">
+          <span class="skill-icon" aria-hidden="true">🎨</span>
+          <span class="label">Figma</span>
+          <span class="level" aria-label="Tingkat kemahiran">Ahli</span>
+          <span class="percent">90%</span>
+          <div class="bar" aria-label="Figma 90%" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"><div style="width:90%"></div></div>
+          <div class="dots" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+        </div>
+        <div class="skill" data-skill="Flutter" data-info="UI toolkit untuk aplikasi mobile" data-percent="80" title="UI toolkit untuk aplikasi mobile">
+          <span class="skill-icon" aria-hidden="true">📱</span>
+          <span class="label">Flutter</span>
+          <span class="level" aria-label="Tingkat kemahiran">Mahir</span>
+          <span class="percent">80%</span>
+          <div class="bar" aria-label="Flutter 80%" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"><div style="width:80%"></div></div>
+          <div class="dots" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+        </div>
+        <div class="skill" data-skill="HTML/CSS" data-info="Fondasi antarmuka web" data-percent="95" title="Fondasi antarmuka web">
+          <span class="skill-icon" aria-hidden="true">🌐</span>
+          <span class="label">HTML/CSS</span>
+          <span class="level" aria-label="Tingkat kemahiran">Ahli</span>
+          <span class="percent">95%</span>
+          <div class="bar" aria-label="HTML/CSS 95%" role="progressbar" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100"><div style="width:95%"></div></div>
+          <div class="dots" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+        </div>
+        <div class="skill" data-skill="JavaScript" data-info="Bahasa untuk interaktivitas web" data-percent="85" title="Bahasa untuk interaktivitas web">
+          <span class="skill-icon" aria-hidden="true">⚡️</span>
+          <span class="label">JavaScript</span>
+          <span class="level" aria-label="Tingkat kemahiran">Mahir</span>
+          <span class="percent">85%</span>
+          <div class="bar" aria-label="JavaScript 85%" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"><div style="width:85%"></div></div>
+          <div class="dots" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Projects ===== -->
+    <section id="projects" class="section panel reveal">
+      <p class="eyebrow">Karya</p>
+      <h2>Proyek Akademik</h2>
+      <div class="projects-grid">
+      <a class="project-card tilt project-link" href="https://www.figma.com/proto/ocSM0gi1RRyDxNrc4bSaEK/IMK---Olivia?node-id=0-1" target="_blank" rel="noopener noreferrer"
+        data-title="OLIVIA" data-desc="Aplikasi pelaporan & pencarian barang hilang. (Figma + Flutter)" data-tags="UX,Mobile,Flutter" data-img="project1.png" data-link="https://www.figma.com/proto/ocSM0gi1RRyDxNrc4bSaEK/IMK---Olivia?node-id=0-1">
+       <img class="blur-up" loading="lazy" src="project1.png" alt="OLIVIA Project" />
+          <div class="project-info">
+            <h3>OLIVIA</h3>
+            <p>Aplikasi pelaporan & pencarian barang hilang. (Figma + Flutter)</p>
+            <ul class="chips"><li>UX</li><li>Mobile</li><li>Flutter</li></ul>
+          </div>
+       <div class="overlay">Detail Proyek →</div>
+        </a>
+      <a class="project-card tilt project-link" href="https://www.figma.com/proto/zY0xobH1mPNUAmFrWe27H3" target="_blank" rel="noopener noreferrer"
+        data-title="Sampah Go" data-desc="Prototype aplikasi pengelolaan sampah digital." data-tags="UI,GreenTech" data-img="project2.png" data-link="https://www.figma.com/proto/zY0xobH1mPNUAmFrWe27H3">
+       <img class="blur-up" loading="lazy" src="project2.png" alt="Sampah Go" />
+          <div class="project-info">
+            <h3>Sampah Go</h3>
+            <p>Prototype aplikasi pengelolaan sampah digital.</p>
+            <ul class="chips"><li>UI</li><li>GreenTech</li></ul>
+          </div>
+       <div class="overlay">Detail Proyek →</div>
+        </a>
+      <a class="project-card tilt project-link" href="https://www.figma.com/proto/p2IZ9vnubsI5VtY9D5Y0sK" target="_blank" rel="noopener noreferrer"
+        data-title="Kang Galon" data-desc="Prototype pemesanan galon dengan fitur tracking." data-tags="UX,Tracking" data-img="project3.png" data-link="https://www.figma.com/proto/p2IZ9vnubsI5VtY9D5Y0sK">
+       <img class="blur-up" loading="lazy" src="project3.png" alt="Kang Galon" />
+          <div class="project-info">
+            <h3>Kang Galon</h3>
+            <p>Prototype pemesanan galon dengan fitur tracking.</p>
+            <ul class="chips"><li>UX</li><li>Tracking</li></ul>
+          </div>
+       <div class="overlay">Detail Proyek →</div>
+        </a>
+      <a class="project-card tilt project-link" href="https://www.figma.com/proto/0OfEeuuEfRPFjClhnYOqOy" target="_blank" rel="noopener noreferrer"
+        data-title="Sistem Pembayaran IPL" data-desc="UI/UX untuk sistem pembayaran iuran lingkungan." data-tags="Dashboard,Payment" data-img="project4.png" data-link="https://www.figma.com/proto/0OfEeuuEfRPFjClhnYOqOy">
+       <img class="blur-up" loading="lazy" src="project4.png" alt="Sistem Pembayaran IPL" />
+          <div class="project-info">
+            <h3>Sistem Pembayaran IPL</h3>
+            <p>UI/UX untuk sistem pembayaran iuran lingkungan.</p>
+            <ul class="chips"><li>Dashboard</li><li>Payment</li></ul>
+          </div>
+       <div class="overlay">Detail Proyek →</div>
+        </a>
+      </div>
+    </section>
+
+    <!-- ===== Figma Case Studies ===== -->
+    <section id="figma" class="section panel reveal">
+      <p class="eyebrow">Case Studies</p>
+      <h2>UI/UX Case Studies (Figma)</h2>
+      <div class="figma-grid">
+        <div class="figma-card">
+          <h4>Project OLIVIA</h4>
+      <a class="btn" href="https://www.figma.com/proto/ocSM0gi1RRyDxNrc4bSaEK/IMK---Olivia?node-id=0-1" target="_blank" rel="noopener noreferrer">Lihat Figma</a>
+        </div>
+        <div class="figma-card">
+          <h4>Sampah Go</h4>
+      <a class="btn" href="https://www.figma.com/proto/zY0xobH1mPNUAmFrWe27H3" target="_blank" rel="noopener noreferrer">Lihat Figma</a>
+        </div>
+        <div class="figma-card">
+          <h4>Kang Galon</h4>
+      <a class="btn" href="https://www.figma.com/proto/p2IZ9vnubsI5VtY9D5Y0sK" target="_blank" rel="noopener noreferrer">Lihat Figma</a>
+        </div>
+        <div class="figma-card">
+          <h4>Sistem IPL</h4>
+      <a class="btn" href="https://www.figma.com/proto/0OfEeuuEfRPFjClhnYOqOy" target="_blank" rel="noopener noreferrer">Lihat Figma</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Contact ===== -->
+  <section id="contact" class="section panel reveal">
+  <h2>Kontak</h2>
+  <p>Silakan hubungi saya melalui form berikut (otomatis kirim ke WhatsApp):</p>
+  <form class="contact-form" id="contact-form" onsubmit="sendToWhatsApp(event)">
+    <div class="field">
+      <label for="name">Nama</label>
+      <input type="text" id="name" name="name" required autocomplete="name" />
+    </div>
+    <div class="field">
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" required autocomplete="email" />
+    </div>
+    <div class="field">
+      <label for="message">Pesan</label>
+      <textarea rows="4" id="message" name="message" required maxlength="500"></textarea>
+      <div class="meta">
+        <small class="counter"><span id="message-count">0</span>/500</small>
+      </div>
+    </div>
+    <button type="submit" class="btn">Kirim via WhatsApp</button>
+  </form>
+</section>
+
+
+  </main>
+
+  <footer class="footer">
+    <small>&copy; 2025 Diva Rosaulina Ambarita</small>
+  </footer>
+  <button class="to-top" aria-label="Kembali ke atas">↑</button>
+  <div class="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Project Modal -->
+  <div class="modal" id="project-modal" aria-hidden="true">
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-describedby="modal-desc">
+      <button class="modal-close" aria-label="Tutup modal" data-close>×</button>
+      <div class="modal-content">
+        <img class="modal-cover" src="" alt="" />
+        <div class="modal-body">
+          <p class="eyebrow">Detail Proyek</p>
+          <h3 id="modal-title"></h3>
+          <p id="modal-desc"></p>
+          <ul class="chips modal-chips"></ul>
+          <div class="modal-actions">
+            <a class="btn modal-figma" href="#" target="_blank" rel="noopener">Lihat di Figma</a>
+            <button class="btn-outline" data-close>Tutup</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
